@@ -1,6 +1,6 @@
 # RandomCAD
 
-A working log of mechanical parts, assemblies, and quick snapshots built while learning CAD and physical design.
+A working log of mechanical parts, assemblies, and quick snapshots built while learning CAD and physical design of mechanical systems.
 
 This repository is intentionally informal: part files, test extrusions, tolerance checks, and reference screenshots live here as they are modeled rather than waiting for a polished "finished" release.
 
