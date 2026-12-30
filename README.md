@@ -10,7 +10,7 @@ This repository is intentionally informal: part files, test extrusions, toleranc
 - **Snapshots:** Viewport renders, orthographic captures, and section views for quick visual checks without opening the CAD suite.
 - **Iteration Notes:** Brief notes on design intent, fit assumptions, or what changed between revisions.
 
-## Suggested Folder Layout
+## Suggested Folder Layout;
 
 ```text
 RandomCAD/
